@@ -1,43 +1,32 @@
-# Hi, I'm Abeer Ilyas
+# Abeer Ilyas
 
-### Computer Vision and AI Engineer · Project Lead
+Computer vision engineer. I build detection, OCR and vision-language systems that run on the customer's own hardware, and I test them on data they have not seen.
 
-I build production computer vision systems in Python and PyTorch: self-hosted pipelines that combine object detection, OCR, and vision-language models, with no third-party API dependency and client data kept on-premise.
+## Projects
 
-## What I work on
+**[juggle-cv](https://github.com/4833R11Y45/juggle-cv)**: football juggling analysis from ordinary video. It counts touches, names the body part, and measures flight time and height by fitting a parabola to each flight. YOLOX and RTMPose on ONNX Runtime, with a 28 MB profile for phone-class CPUs. On the clearer unseen clips it reaches 0.90 recall and 0.96 precision. The README covers the test method and where it fails.
 
-**Document and drawing analysis.** Detection, OCR, and vision-language pipelines that run unattended in production, including vector geometry parsing and tag extraction for technical drawings.
+**[mirage-solar-segmentation](https://github.com/4833R11Y45/mirage-solar-segmentation)**: can a 21.6 MB general vision model be specialised for rooftop solar panels? Mirage against SegFormer-B0 and YOLO26n-seg, trained on the same 39,546 tiles and scored on the same 7,789 held-out tiles, with CPU and browser timing. Fine-tuning took Mirage from 0.07 to 0.76 IoU. The two dedicated models reached 0.83 and ran faster.
 
-**Model serving and reliability.** GPU memory gating, per-request checkpointing, and a vLLM migration that cut a four-document batch from 6 minutes to 2.
+**[Vehicle detection from surveillance drones](https://github.com/4833R11Y45/Vehicle-Detection-using-YOLOv8-Faster-R-CNN-and-SSD)**: code for my first-author paper at IEEE ICECET 2024. It benchmarks YOLOv8, Faster R-CNN and SSD under domain shift and releases the Pak Vehicles UAV dataset. [Paper (DOI)](https://doi.org/10.1109/ICECET.2024.10698500)
 
-**Edge and aerial detection.** YOLO training and benchmarking for real-time edge deployment and UAV vehicle detection.
+## Open source
 
-## Research
+**Ultralytics**: [PR #28054](https://github.com/ultralytics/ultralytics/pull/28054), merged. A position-bias experiment on satellite tiles became a note in the augmentation guide on validating object-centred datasets with tiles cut the way they are at deployment.
 
-First author of **"Deep Learning Application for Vehicle Detection through Surveillance Drones"**, presented at IEEE ICECET 2024. It benchmarks YOLOv8, Faster R-CNN and SSD under domain shift and releases the Pak Vehicles UAV dataset.
+## Client work
 
-[Paper (DOI)](https://doi.org/10.1109/ICECET.2024.10698500) · [Code](https://github.com/4833R11Y45/Vehicle-Detection-using-YOLOv8-Faster-R-CNN-and-SSD)
+Most of my production work is under NDA, so the code is private. In outline:
+
+- **Handwritten lab forms, fully offline.** Replaced hosted detection and LLM APIs with a local YOLO detector and a self-hosted vision-language model on vLLM, so the product runs inside a lab's network. Per-form processing went from 2 to 5 minutes to 6 to 30 seconds (8.8 s average).
+- **Serving and reliability.** Per-request checkpointing and intake gated on live GPU memory, after CUDA out-of-memory failures under peak load. Every production YOLO model exported and deployed on ONNX Runtime.
+- **Technical drawings.** Legend parsing, tag extraction and tag-to-schedule reconciliation for HVAC takeoff, using vector geometry, OCR and VLM extraction.
 
 ## Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+Python · PyTorch · ONNX Runtime · OpenCV · vLLM · Transformers · YOLO · YOLOX · PaddleOCR · FastAPI · Docker
 
-YOLO · PaddleOCR · vLLM · Transformers · LoRA and ControlNet
-
-## Selected public repos
-
-**[Vehicle-Detection-using-YOLOv8-Faster-R-CNN-and-SSD](https://github.com/4833R11Y45/Vehicle-Detection-using-YOLOv8-Faster-R-CNN-and-SSD)**: code for the ICECET 2024 paper.
-
-**[Paddle_OCR_TextDetection_and_TextRecognition](https://github.com/4833R11Y45/Paddle_OCR_TextDetection_and_TextRecognition)**: PaddleOCR detection and recognition.
-
-**[YOLOX](https://github.com/4833R11Y45/YOLOX)**: YOLOX training, validation and testing.
-
-## Connect
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/abeer-i-498206206/) · [Email](mailto:abeer.ilyas2001@gmail.com)
 
